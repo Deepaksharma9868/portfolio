@@ -46,8 +46,8 @@ export const PERSONAL_INFO = {
   age: 21,
   degree: "B.Sc. in Animation and Multimedia",
   freelance: "Available",
-  bioShort: "Creative UI/UX and Interaction Designer with a strong foundation in user-centred design, visual storytelling, and digital experience craft.",
-  bioLong: "Creative UI/UX and Interaction Designer with a strong foundation in user-centred design, visual storytelling, and digital experience craft. Experienced in designing intuitive interfaces across web and mobile platforms using Figma, Adobe XD, and the Adobe Creative Suite — from early-stage wireframes and interactive prototypes to polished, production-ready visual systems. Skilled in translating complex user requirements into clean, accessible designs aligned with brand guidelines and business goals. As a Vibe Coder, brings ideas to life rapidly using AI-driven tools such as Cursor, Bolt, Lovable, Framer, and v0 by Vercel — bridging the gap between design and development through prompt-driven UI workflows. Committed to delivering impactful, data-informed digital experiences that are as functional as they are beautiful."
+  bioShort: "Product Designer specializing in UI/UX and interaction design, with a strong foundation in visual design and AI-assisted product development.",
+  bioLong: "Product Designer specializing in UI/UX and interaction design, with a strong foundation in visual design and AI-assisted product development. Experienced in designing responsive web and mobile experiences in Figma and Adobe XD, with hands-on practice in wireframing, prototyping, information architecture, and design systems. Uses AI-assisted rapid-prototyping tools – Cursor, Lovable, Bolt, v0, and Framer – to transform ideas into functional product experiences."
 };
 
 export const SOCIAL_LINKS = [
@@ -102,15 +102,13 @@ export const SKILLS: SkillItem[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    period: "Apr 2026 – Jul 2026",
+    period: "Project-Based",
     role: "Video Editor & Graphic Designer",
-    company: "Vansh Industries — Internship",
-    location: "Greater Noida, India",
+    company: "Vansh Industries — Project-Based",
+    location: "Noida, India",
     description: [
-      "Designed creative marketing materials for digital and print campaigns.",
-      "Edited promotional, social media, and product videos using Adobe Premiere Pro and After Effects.",
-      "Created engaging social media posts, banners, brochures, and product catalogs.",
-      "Collaborated with the marketing team to maintain consistent brand identity."
+      "Designed digital and print marketing materials while maintaining consistent visual systems and brand guidelines.",
+      "Edited promotional and product videos in Premiere Pro and After Effects, and developed social media creatives, banners, brochures, and product catalogues in collaboration with the marketing team."
     ]
   },
   {
@@ -119,21 +117,18 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: "Arjan Dugal — Internship",
     location: "Greater Noida, India",
     description: [
-      "Assisted in creating motion graphics and video content for digital media campaigns and social platforms.",
-      "Designed graphics and promotional creatives using Photoshop and Illustrator, maintaining brand consistency.",
-      "Captured photography and videography for events and social media, contributing to end-to-end content production."
+      "Created motion graphics and video content for digital media campaigns using Photoshop and Illustrator, maintaining brand consistency.",
+      "Captured event photography and videography, contributing to end-to-end content production."
     ]
   },
   {
     period: "Project-Based",
     role: "Motion Graphics & Visual Designer",
     company: "SoundBytech — Project-Based",
-    location: "Greater Noida, India",
+    location: "Delhi, India",
     description: [
       "Designed interactive screen layouts and high-fidelity prototypes in Figma to support digital campaign requirements.",
-      "Created motion graphics, transitions, and animated sequences to enhance user engagement and brand storytelling.",
-      "Developed promotional visual content for Cafe Delhi Heights and SoundBytech's Private Cinema reel, ensuring a consistent visual identity across all touchpoints.",
-      "Collaborated with stakeholders to align deliverables with campaign objectives and target audience expectations."
+      "Created motion graphics and animated sequences for Cafe Delhi Heights and SoundBytech's Private Cinema reel, aligning deliverables with stakeholder objectives."
     ]
   },
   {
@@ -142,10 +137,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     company: "Kohinoor Event — Project-Based",
     location: "Greater Noida, India",
     description: [
-      "Designed digital creatives, banners, and social media assets with clear visual hierarchy and brand consistency.",
-      "Translated event briefs into polished, publication-ready design components using Photoshop and Illustrator.",
-      "Collaborated with event and marketing teams to deliver high-quality assets within tight deadlines.",
-      "Ensured all designs adhered to established brand guidelines and accessibility considerations."
+      "Designed digital creatives and social media assets with clear visual hierarchy and brand consistency within tight event deadlines."
     ]
   }
 ];
@@ -174,23 +166,21 @@ export const EDUCATION: EducationItem[] = [
 export const SELECTED_PROJECTS_RESUME = [
   {
     title: "Modern SaaS FinTech Dashboard",
-    description: "Crafted a SaaS finance dashboard with real-time data visualisation components, clean card-based layouts, and user-friendly analytics flows — translating complex financial data into an accessible, intuitive experience."
-  },
-  {
-    title: "Portfolio Website",
-    description: "Designed a dark-themed, mobile-responsive personal portfolio using Figma, emphasising clean layout, strong personal branding, and intuitive navigation to create a premium first impression while maintaining usability."
+    description: "Designed a SaaS fintech dashboard to simplify complex financial data through structured information architecture and analytics-focused user flows. Created wireframes, high-fidelity UI screens, and reusable components for a card-based, responsive dashboard layout. Used AI-assisted prototyping to iterate on interface concepts and move rapidly from concept to functional prototype."
   },
   {
     title: "CHOIR — Luxury Automotive Website Design",
-    description: "Designed a luxury automotive website concept for CHOIR, featuring cinematic visuals, monochromatic branding, premium UI/UX, vehicle showcase pages, and an interactive enquiry experience focused on high-end automotive storytelling."
+    description: "Designed a premium automotive web experience focused on brand storytelling, product discovery, and enquiry conversion. Developed a monochromatic visual system with cinematic imagery and strong visual hierarchy. Designed an interactive enquiry flow to guide users from vehicle exploration to customer action."
+  },
+  {
+    title: "Personal Portfolio Website",
+    description: "Designed and developed a responsive portfolio experience showcasing product, UI/UX, visual, and AI-assisted design work. Defined the information architecture, layouts, and visual design system, then built the experience in Framer. Focused on intuitive navigation, accessibility, and project storytelling."
   }
 ];
 
 export const TOOLS_AND_TECHNOLOGIES = [
-  { category: "Design", items: "Adobe Photoshop, Adobe Illustrator, Figma, Adobe XD" },
-  { category: "Motion & Video", items: "Adobe After Effects, Adobe Premiere Pro" },
-  { category: "AI & Generative", items: "Adobe Firefly, Midjourney, DALL·E, Runway ML, ChatGPT, Claude (Prompt Engineering)" },
-  { category: "Vibe Coding", items: "Cursor, Bolt, Lovable, Framer, Webflow, v0 by Vercel, Replit (Prompt-to-UI & AI-Driven Development)" }
+  { category: "Design & Development Tools", items: "Figma, Framer, Adobe XD, Cursor, v0, Lovable, Bolt, Webflow, Replit" },
+  { category: "Visual & Motion Tools", items: "Photoshop, Illustrator, After Effects, Premiere Pro, Midjourney, Adobe Firefly" }
 ];
 
 export const LANGUAGES = [
@@ -486,21 +476,27 @@ export const BLOG_POSTS: BlogPost[] = [
 ];
 
 export const CORE_SKILLS = [
+  "Product Design",
   "UI/UX Design",
   "Interaction Design",
   "User Research",
+  "Design Thinking",
+  "Information Architecture",
   "User Flows",
-  "Wireframing & Prototyping",
+  "Wireframing",
   "Prototyping",
-  "Visual Hierarchy & Layout",
+  "Usability Testing",
+  "Accessibility",
   "Design Systems",
-  "Responsive Design",
-  "Brand Identity Design",
+  "Visual Hierarchy & Layout",
   "Typography",
-  "Usability & Accessibility",
+  "Responsive Design",
+  "Brand Identity",
   "Motion Graphics",
   "AI-Assisted Design",
-  "Vibe Coding",
+  "AI-Powered Prototyping",
+  "Prompt Engineering",
   "Prompt-Driven UI Development",
-  "No-Code & Low Code Prototyping"
+  "Rapid Prototyping",
+  "Vibe Coding"
 ];
